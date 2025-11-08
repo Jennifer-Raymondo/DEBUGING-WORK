@@ -1,0 +1,55 @@
+Error: Amount should be above
+    at BankAccount.deposit (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:14:13)
+    at Object.<anonymous> (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:33:9)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Object..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+Error: Amount should be above
+    at BankAccount.deposit (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:14:13)
+    at Object.<anonymous> (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:33:9)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Object..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+Error: Amount should be above
+    at BankAccount.deposit (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:14:13)
+    at Object.<anonymous> (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:31:9)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Object..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+Error: You have insufficient balance on your account
+    at BankAccount.withdraw (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:22:13)
+    at Object.<anonymous> (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:34:9)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Object..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+Error: Amount should be above
+    at BankAccount.deposit (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:14:13)
+    at Object.<anonymous> (C:\Users\THINKPAD\Documents\DEBUG WORK\debugging.js:33:9)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Object..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
